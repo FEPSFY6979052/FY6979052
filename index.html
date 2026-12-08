@@ -40,10 +40,10 @@
 
 <body>
   <img src="WebBanner2026.png" alt="Banner" width="900" height="300">
-  <h1 style="font-weight:bold;">ENG0018 Computer Laboratory 2026/27</h1>
+  <h1>ENG0018 Computer Laboratory 2026/27</h1>
   <h2>Student URN: 6979052</h2>
   <hr>
-  <h2 style="font-family:calibri; font-weight:bold;"><b>Conference paper: The Evolution Of Automotive Braking Systems</b></h2>
+  <h2><b>Conference paper: The Evolution Of Automotive Braking Systems</b></h2>
   <hr>
   <div class="ex1">
     <table>
@@ -76,14 +76,14 @@ Abstract
   <hr>
   <h3 id="Introduction">Introduction</h3>
   <div class="ex1">
-<pre>
+<pre id="Introduction_InText">
 Introduction
 </pre>
   </div>
 
   <hr>
   <h3 id="Analysis-and-discussion">Analysis and discussion</h3>
-  <p>
+  <p id="Analysis_InText">
   Analysis and discussion
   </p>
 
@@ -275,13 +275,11 @@ References
   }
 
   function displayTotalWordCount() {
-    const IntroductionCount = displayWordCount("Introduction");
-    const AnalysisCount = displayWordCount("Analysis-and-discussion");
-    const AbstractCount = displayWordCount("Abstract")
-    const totalWordCount = IntroductionCount + AnalysisCount + AbstractCount;     
+    const IntroductionCount = displayWordCount("Introduction_InText");
+    const AnalysisCount = displayWordCount("Analysis_InText");
+    const totalWordCount = IntroductionCount + AnalysisCount;
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
-
   window.addEventListener("load", displayTotalWordCount);
 </script>  
 </body>
